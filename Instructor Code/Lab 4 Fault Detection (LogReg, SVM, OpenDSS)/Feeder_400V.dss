@@ -1,0 +1,54 @@
+! ============================================================================
+! 25PR602 Lab 4 - 400 V distribution feeder for fault detection
+!
+!   11 kV grid -> 250 kVA, 11/0.4 kV Dyn11 transformer -> 400 V feeder
+!   6 line sections (L1 ... L6, 60 m each), one load at every node (B1 ... B6)
+!   Relay at bus LV measures phase-A voltage and phase-A current of line L1
+!
+! Open this file in OpenDSS and click "Compile" (or run it from Python with
+! generate_line_fault_data.py), then "Solve" to get the normal power flow.
+! ============================================================================
+
+Clear
+
+! ---- 11 kV grid (Thevenin source) -------------------------------------------
+New Circuit.Feeder  basekv=11  pu=1.0  phases=3  bus1=SRC  MVAsc3=250  MVAsc1=200
+
+! ---- Distribution transformer 250 kVA, 11/0.4 kV, Dyn11, Z = 4.5 % ----------
+New Transformer.TX  phases=3  windings=2  buses=[SRC LV]  conns=[delta wye]
+~ kvs=[11 0.4]  kvas=[250 250]  %r=1.2  xhl=4.5
+
+! ---- LV cable / overhead line data (per km) ---------------------------------
+New Linecode.LV  nphases=3  r1=0.206  x1=0.080  r0=0.618  x0=0.240  units=km
+
+! ---- Feeder sections --------------------------------------------------------
+New Line.L1  bus1=LV  bus2=B1  linecode=LV  length=0.06  units=km
+New Line.L2  bus1=B1  bus2=B2  linecode=LV  length=0.06  units=km
+New Line.L3  bus1=B2  bus2=B3  linecode=LV  length=0.06  units=km
+New Line.L4  bus1=B3  bus2=B4  linecode=LV  length=0.06  units=km
+New Line.L5  bus1=B4  bus2=B5  linecode=LV  length=0.06  units=km
+New Line.L6  bus1=B5  bus2=B6  linecode=LV  length=0.06  units=km
+
+! ---- Loads (rated values; total 210 kW) -------------------------------------
+New Load.LD1  bus1=B1  phases=3  kv=0.4  kw=45  pf=0.9  model=1
+New Load.LD2  bus1=B2  phases=3  kv=0.4  kw=35  pf=0.9  model=1
+New Load.LD3  bus1=B3  phases=3  kv=0.4  kw=40  pf=0.9  model=1
+New Load.LD4  bus1=B4  phases=3  kv=0.4  kw=30  pf=0.9  model=1
+New Load.LD5  bus1=B5  phases=3  kv=0.4  kw=35  pf=0.9  model=1
+New Load.LD6  bus1=B6  phases=3  kv=0.4  kw=25  pf=0.9  model=1
+
+Set voltagebases=[11 0.4]
+Calcvoltagebases
+
+! ---- Normal power flow ------------------------------------------------------
+Set mode=snap
+Solve
+
+! ---- Examples of the events simulated by generate_line_fault_data.py --------
+! Single line-to-ground fault (phase A) at bus B4 with Rf = 0.1 ohm:
+!   New Fault.F  phases=1  bus1=B4.1  bus2=B4.0  r=0.1
+! Line-to-line fault (A-B):            New Fault.F phases=1 bus1=B4.1 bus2=B4.2 r=0.1
+! Double line-to-ground fault (A-B-G): New Fault.F phases=2 bus1=B4.1.2 bus2=B4.0.0 r=0.1
+! Three-phase fault:                   New Fault.F phases=3 bus1=B4 r=0.1
+! Open conductor (phase A of L1):      Open Line.L1 term=2 cond=1
+! Then:  Solve   and   Show Currents / Show Voltages LN
