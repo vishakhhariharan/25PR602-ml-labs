@@ -1,0 +1,301 @@
+Consumer_ID,Daily_Energy_kWh,Peak_Demand_kW,Load_Factor,Peak_Hour,Actual_Category
+C001,10.8,1.48,0.304,20,Residential
+C002,1090.91,53.28,0.853,15,Industrial
+C003,67.06,4.84,0.578,15,Commercial
+C004,729.28,39.09,0.777,11,Industrial
+C005,10.85,1.01,0.446,19,Residential
+C006,1065.13,57.37,0.774,17,Industrial
+C007,9.27,0.93,0.414,19,Residential
+C008,8.12,1.06,0.319,20,Residential
+C009,760.03,37.38,0.847,16,Industrial
+C010,6.5,0.79,0.341,20,Residential
+C011,257.54,16.54,0.649,2,Night-shift industry
+C012,54.76,3.97,0.575,14,Commercial
+C013,8.05,1.15,0.293,22,Residential
+C014,632.94,35.0,0.753,16,Industrial
+C015,6.29,0.76,0.345,19,Residential
+C016,9.48,0.92,0.428,22,Residential
+C017,7.61,0.89,0.356,21,Residential
+C018,84.49,6.08,0.579,12,Commercial
+C019,45.89,3.14,0.608,15,Commercial
+C020,11.82,1.4,0.351,20,Residential
+C021,8.51,1.12,0.318,22,Residential
+C022,11.8,1.1,0.447,19,Residential
+C023,76.65,5.22,0.612,14,Commercial
+C024,42.3,3.49,0.505,11,Commercial
+C025,420.28,24.03,0.729,15,Industrial
+C026,10.27,1.35,0.318,22,Residential
+C027,469.11,23.16,0.844,15,Industrial
+C028,50.35,3.77,0.557,11,Commercial
+C029,153.68,9.13,0.702,3,Night-shift industry
+C030,325.48,20.37,0.666,0,Night-shift industry
+C031,115.22,8.42,0.57,15,Commercial
+C032,474.83,23.33,0.848,11,Industrial
+C033,316.43,18.1,0.729,1,Night-shift industry
+C034,50.5,4.4,0.478,12,Commercial
+C035,48.09,3.68,0.545,15,Commercial
+C036,42.1,3.24,0.542,11,Commercial
+C037,718.6,38.78,0.772,12,Industrial
+C038,410.35,26.6,0.643,2,Night-shift industry
+C039,13.07,1.64,0.331,19,Residential
+C040,7.95,1.11,0.3,21,Residential
+C041,56.76,5.02,0.471,15,Commercial
+C042,5.88,0.83,0.295,21,Residential
+C043,9.81,1.1,0.372,19,Residential
+C044,9.82,1.29,0.318,21,Residential
+C045,304.16,16.95,0.748,1,Night-shift industry
+C046,522.62,27.63,0.788,10,Industrial
+C047,69.15,5.63,0.512,15,Commercial
+C048,14.71,1.99,0.307,21,Residential
+C049,8.08,0.92,0.366,19,Residential
+C050,44.7,3.51,0.531,15,Commercial
+C051,440.89,20.6,0.892,13,Industrial
+C052,245.38,12.82,0.797,2,Night-shift industry
+C053,88.95,7.72,0.48,14,Commercial
+C054,876.26,47.2,0.773,15,Industrial
+C055,113.5,9.38,0.504,13,Commercial
+C056,9.63,0.99,0.405,20,Residential
+C057,61.9,4.55,0.567,14,Commercial
+C058,100.11,7.85,0.531,11,Commercial
+C059,1117.6,53.23,0.875,12,Industrial
+C060,73.53,6.46,0.474,13,Commercial
+C061,8.2,0.9,0.38,21,Residential
+C062,50.18,3.4,0.616,14,Commercial
+C063,983.26,48.61,0.843,17,Industrial
+C064,12.12,1.17,0.432,20,Residential
+C065,484.84,26.56,0.761,11,Industrial
+C066,5.86,0.77,0.317,21,Residential
+C067,50.11,3.53,0.591,15,Commercial
+C068,81.53,5.97,0.569,13,Commercial
+C069,48.62,3.84,0.527,14,Commercial
+C070,50.96,4.43,0.479,12,Commercial
+C071,5.28,0.61,0.361,20,Residential
+C072,621.29,29.49,0.878,14,Industrial
+C073,747.01,38.44,0.81,14,Industrial
+C074,14.46,1.57,0.383,22,Residential
+C075,10.55,1.57,0.28,20,Residential
+C076,40.01,3.4,0.49,14,Commercial
+C077,275.85,16.53,0.696,2,Night-shift industry
+C078,76.84,6.72,0.476,13,Commercial
+C079,95.0,8.17,0.485,13,Commercial
+C080,955.75,55.46,0.718,14,Industrial
+C081,8.79,0.91,0.402,20,Residential
+C082,12.51,1.17,0.446,19,Residential
+C083,378.83,19.99,0.789,0,Night-shift industry
+C084,6.72,0.7,0.4,19,Residential
+C085,43.02,3.34,0.537,11,Commercial
+C086,8.17,0.79,0.431,21,Residential
+C087,11.22,1.05,0.445,20,Residential
+C088,41.11,3.66,0.468,15,Commercial
+C089,73.11,5.0,0.609,12,Commercial
+C090,10.16,1.0,0.425,19,Residential
+C091,498.3,26.1,0.796,3,Night-shift industry
+C092,1035.82,60.44,0.714,12,Industrial
+C093,54.02,3.69,0.61,13,Commercial
+C094,6.14,0.82,0.311,20,Residential
+C095,6.88,1.0,0.288,21,Residential
+C096,685.3,32.08,0.89,16,Industrial
+C097,61.5,5.06,0.507,15,Commercial
+C098,6.47,0.85,0.317,19,Residential
+C099,6.44,0.86,0.312,21,Residential
+C100,271.74,16.89,0.671,3,Night-shift industry
+C101,43.27,3.36,0.536,11,Commercial
+C102,10.52,1.41,0.311,21,Residential
+C103,218.95,13.07,0.698,1,Night-shift industry
+C104,7.38,1.06,0.291,21,Residential
+C105,48.45,4.03,0.501,11,Commercial
+C106,300.17,16.8,0.744,3,Night-shift industry
+C107,107.39,7.83,0.572,15,Commercial
+C108,980.98,57.42,0.712,17,Industrial
+C109,11.55,1.59,0.303,21,Residential
+C110,82.7,5.59,0.616,12,Commercial
+C111,9.94,1.15,0.359,19,Residential
+C112,13.37,1.6,0.348,22,Residential
+C113,5.72,0.66,0.361,22,Residential
+C114,993.89,57.4,0.721,9,Industrial
+C115,9.62,1.05,0.382,21,Residential
+C116,12.12,1.22,0.415,22,Residential
+C117,9.55,1.2,0.332,22,Residential
+C118,52.78,4.52,0.486,12,Commercial
+C119,90.34,8.17,0.461,15,Commercial
+C120,11.86,1.13,0.439,22,Residential
+C121,76.16,6.89,0.461,13,Commercial
+C122,13.46,1.94,0.29,19,Residential
+C123,13.01,1.5,0.362,20,Residential
+C124,14.62,1.57,0.387,20,Residential
+C125,94.36,6.95,0.566,13,Commercial
+C126,5.78,0.86,0.282,20,Residential
+C127,53.11,3.62,0.612,14,Commercial
+C128,40.03,2.94,0.568,12,Commercial
+C129,8.29,0.86,0.402,22,Residential
+C130,420.82,23.05,0.761,2,Night-shift industry
+C131,58.8,4.11,0.597,11,Commercial
+C132,422.88,24.03,0.733,3,Night-shift industry
+C133,56.62,5.08,0.465,12,Commercial
+C134,1060.28,59.62,0.741,15,Industrial
+C135,5.89,0.72,0.34,19,Residential
+C136,492.43,27.71,0.741,15,Industrial
+C137,14.3,1.49,0.399,21,Residential
+C138,7.78,0.84,0.387,20,Residential
+C139,269.89,15.12,0.744,2,Night-shift industry
+C140,6.37,0.72,0.366,22,Residential
+C141,43.43,2.94,0.615,13,Commercial
+C142,525.58,27.11,0.808,9,Industrial
+C143,156.79,8.55,0.764,2,Night-shift industry
+C144,95.76,7.48,0.533,15,Commercial
+C145,5.04,0.61,0.346,21,Residential
+C146,9.54,1.09,0.365,19,Residential
+C147,666.95,33.71,0.824,14,Industrial
+C148,6.49,0.79,0.342,20,Residential
+C149,94.18,8.7,0.451,15,Commercial
+C150,104.65,7.86,0.555,13,Commercial
+C151,158.94,8.37,0.791,0,Night-shift industry
+C152,6.48,0.9,0.301,19,Residential
+C153,285.05,16.13,0.736,2,Night-shift industry
+C154,83.27,7.62,0.455,13,Commercial
+C155,60.46,4.67,0.539,13,Commercial
+C156,461.01,23.37,0.822,14,Industrial
+C157,13.19,1.45,0.38,22,Residential
+C158,47.96,3.66,0.546,15,Commercial
+C159,9.77,1.36,0.3,19,Residential
+C160,259.76,15.17,0.713,4,Night-shift industry
+C161,209.88,14.14,0.618,4,Night-shift industry
+C162,9.03,1.14,0.329,19,Residential
+C163,14.33,1.52,0.394,19,Residential
+C164,682.13,32.44,0.876,14,Industrial
+C165,447.98,26.18,0.713,0,Night-shift industry
+C166,45.23,3.48,0.542,11,Commercial
+C167,9.61,1.1,0.364,20,Residential
+C168,251.08,15.22,0.687,3,Night-shift industry
+C169,383.71,20.73,0.771,3,Night-shift industry
+C170,532.1,29.62,0.749,13,Industrial
+C171,12.98,1.61,0.335,20,Residential
+C172,632.78,36.65,0.719,10,Industrial
+C173,460.45,29.77,0.644,4,Night-shift industry
+C174,580.45,31.67,0.764,17,Industrial
+C175,7.83,0.88,0.373,20,Residential
+C176,542.09,28.03,0.806,14,Industrial
+C177,11.19,1.05,0.442,19,Residential
+C178,6.37,0.74,0.36,22,Residential
+C179,558.48,26.98,0.862,13,Industrial
+C180,286.72,15.95,0.749,0,Night-shift industry
+C181,180.94,11.05,0.682,0,Night-shift industry
+C182,9.09,1.31,0.289,21,Residential
+C183,207.44,13.57,0.637,1,Night-shift industry
+C184,68.06,4.7,0.603,11,Commercial
+C185,200.55,13.4,0.624,0,Night-shift industry
+C186,5.91,0.61,0.403,22,Residential
+C187,196.15,12.54,0.652,2,Night-shift industry
+C188,700.64,33.05,0.883,16,Industrial
+C189,8.54,1.25,0.285,21,Residential
+C190,13.34,1.88,0.295,19,Residential
+C191,61.29,4.64,0.551,12,Commercial
+C192,754.65,41.45,0.759,11,Industrial
+C193,6.4,0.87,0.306,20,Residential
+C194,11.0,1.3,0.354,20,Residential
+C195,6.22,0.6,0.433,19,Residential
+C196,7.11,0.83,0.358,21,Residential
+C197,88.49,7.55,0.488,14,Commercial
+C198,60.28,5.11,0.491,12,Commercial
+C199,438.88,23.52,0.778,12,Industrial
+C200,49.38,3.88,0.53,15,Commercial
+C201,7.41,0.73,0.421,21,Residential
+C202,8.13,0.78,0.432,21,Residential
+C203,439.18,21.63,0.846,17,Industrial
+C204,68.86,4.73,0.606,14,Commercial
+C205,109.26,8.31,0.548,13,Commercial
+C206,6.33,0.59,0.446,21,Residential
+C207,7.45,0.8,0.39,22,Residential
+C208,73.67,6.79,0.452,12,Commercial
+C209,471.37,27.78,0.707,10,Industrial
+C210,701.03,34.47,0.847,10,Industrial
+C211,997.73,58.71,0.708,11,Industrial
+C212,1015.36,47.45,0.892,11,Industrial
+C213,482.13,27.85,0.721,9,Industrial
+C214,50.75,4.16,0.508,11,Commercial
+C215,100.45,8.4,0.498,15,Commercial
+C216,9.56,1.03,0.385,22,Residential
+C217,8.36,1.04,0.335,21,Residential
+C218,845.46,48.21,0.731,16,Industrial
+C219,546.45,28.69,0.794,15,Industrial
+C220,319.21,17.42,0.764,2,Night-shift industry
+C221,464.6,27.27,0.71,17,Industrial
+C222,61.55,5.26,0.488,11,Commercial
+C223,14.07,2.0,0.293,20,Residential
+C224,445.27,25.07,0.74,0,Night-shift industry
+C225,562.62,28.21,0.831,15,Industrial
+C226,86.02,6.69,0.536,11,Commercial
+C227,10.54,1.25,0.351,20,Residential
+C228,99.45,7.7,0.538,13,Commercial
+C229,596.06,32.47,0.765,17,Industrial
+C230,7.39,0.75,0.41,19,Residential
+C231,13.18,1.43,0.385,21,Residential
+C232,178.55,11.77,0.632,0,Night-shift industry
+C233,13.95,1.61,0.361,19,Residential
+C234,47.09,3.31,0.592,15,Commercial
+C235,1004.76,48.37,0.866,9,Industrial
+C236,5.09,0.56,0.376,19,Residential
+C237,5.5,0.8,0.285,22,Residential
+C238,64.19,5.83,0.459,14,Commercial
+C239,13.07,1.72,0.316,22,Residential
+C240,11.41,1.34,0.354,19,Residential
+C241,1069.85,55.2,0.808,11,Industrial
+C242,88.5,7.26,0.508,14,Commercial
+C243,12.15,1.36,0.372,21,Residential
+C244,7.86,1.01,0.326,19,Residential
+C245,11.26,1.34,0.349,20,Residential
+C246,48.39,3.34,0.603,15,Commercial
+C247,11.84,1.24,0.397,21,Residential
+C248,349.43,24.0,0.607,0,Night-shift industry
+C249,493.72,24.32,0.846,15,Industrial
+C250,9.91,1.2,0.345,19,Residential
+C251,6.58,0.64,0.427,19,Residential
+C252,8.14,0.98,0.346,21,Residential
+C253,6.02,0.72,0.349,22,Residential
+C254,5.92,0.63,0.392,22,Residential
+C255,74.82,5.23,0.596,12,Commercial
+C256,270.78,17.42,0.648,1,Night-shift industry
+C257,769.84,41.71,0.769,10,Industrial
+C258,41.82,3.56,0.49,13,Commercial
+C259,7.32,0.95,0.32,19,Residential
+C260,647.86,31.1,0.868,16,Industrial
+C261,1137.59,65.29,0.726,16,Industrial
+C262,998.24,46.85,0.888,9,Industrial
+C263,72.75,6.07,0.5,13,Commercial
+C264,7.72,0.82,0.392,22,Residential
+C265,1097.46,60.78,0.752,15,Industrial
+C266,439.07,25.36,0.721,2,Night-shift industry
+C267,67.62,5.72,0.493,12,Commercial
+C268,9.95,0.99,0.421,21,Residential
+C269,423.08,24.14,0.73,14,Industrial
+C270,12.89,1.43,0.376,19,Residential
+C271,13.94,1.55,0.375,21,Residential
+C272,10.65,1.55,0.286,19,Residential
+C273,79.6,6.98,0.475,15,Commercial
+C274,829.98,48.72,0.71,17,Industrial
+C275,105.07,7.6,0.576,11,Commercial
+C276,9.49,1.31,0.302,19,Residential
+C277,413.78,21.24,0.812,11,Industrial
+C278,12.31,1.59,0.322,22,Residential
+C279,9.34,0.93,0.418,21,Residential
+C280,6.5,0.75,0.359,22,Residential
+C281,14.63,2.09,0.292,19,Residential
+C282,471.14,25.67,0.765,0,Night-shift industry
+C283,5.56,0.62,0.376,21,Residential
+C284,87.72,6.0,0.61,11,Commercial
+C285,90.34,7.37,0.511,14,Commercial
+C286,13.9,1.68,0.344,20,Residential
+C287,80.5,6.61,0.507,15,Commercial
+C288,467.47,26.36,0.739,12,Industrial
+C289,203.97,11.61,0.732,3,Night-shift industry
+C290,7.98,0.74,0.447,21,Residential
+C291,651.82,33.3,0.815,14,Industrial
+C292,389.4,25.56,0.635,0,Night-shift industry
+C293,5.38,0.59,0.383,20,Residential
+C294,66.61,4.9,0.567,12,Commercial
+C295,483.47,30.76,0.655,2,Night-shift industry
+C296,11.82,1.69,0.292,21,Residential
+C297,8.85,1.25,0.295,21,Residential
+C298,11.1,1.61,0.287,19,Residential
+C299,6.54,0.82,0.332,21,Residential
+C300,75.02,6.76,0.462,11,Commercial
